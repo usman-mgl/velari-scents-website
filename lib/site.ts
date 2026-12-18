@@ -56,12 +56,14 @@ export const PRODUCTS: Product[] = [
   {
     slug: "midnight-kissed", name: "Midnight Kissed", audience: "Women's Eau de Parfum", tone: "oxblood",
     tagline: "Own the night.",
-    summary: "A sweet, burgundy-toned eau de parfum for women, made for evenings that deserve a signature.",
+    summary: "A sweet and sensual eau de parfum for women, blending juicy fruit, creamy vanilla and warm caramel.",
     description: [
-      "Midnight Kissed is the Velari Scents eau de parfum for women, written for the woman who owns the night. Its scent leans sweet.",
-      "Its warm amber glass carries the same gold chevron label as the rest of the house, with a sample vial and black-and-gold box to match.",
+      "Midnight Kissed is the Velari Scents eau de parfum for women, written for the woman who owns the night.",
+      "A deliciously sweet and captivating fragrance that blends juicy fruits with creamy vanilla and warm caramel. Soft florals add elegance, while amber and musk leave a smooth, irresistible trail.",
+      "It comes in warm amber glass with the same gold chevron label as the rest of the house, alongside a sample vial and a black-and-gold box.",
     ],
-    price: 4000, character: "Sweet",
+    price: 4000, character: "Sweet & Sensual",
+    notes: { top: ["Juicy Mandarin", "Red Berries", "Pear"], heart: ["Vanilla Orchid", "Jasmine", "Sweet Caramel"], base: ["Warm Vanilla", "White Musk", "Amber", "Tonka Bean"] },
     card: { src: "/images/midnight-kissed-bottle-with-sample-vial.webp", alt: "Midnight Kissed women's eau de parfum in amber glass with a gold chevron label, next to a clear sample vial" },
     gallery: [
       { src: "/images/midnight-kissed-studio-rose-petals.webp", alt: "Midnight Kissed bottle and sample vial among dark rose petals with warm lights behind" },
@@ -69,7 +71,7 @@ export const PRODUCTS: Product[] = [
       { src: "/images/midnight-kissed-studio-spotlight.webp", alt: "Midnight Kissed bottle lit by a warm spotlight on a dark reflective surface" },
       { src: "/images/midnight-kissed-studio-with-box.webp", alt: "Midnight Kissed bottle beside its black and gold box" },
     ],
-    seo: { title: "Midnight Kissed Perfume for Women | Velari Scents", description: "Midnight Kissed by Velari Scents: a sweet, elegant women's eau de parfum at Rs. 4,000, in amber glass with a gold chevron label. Enquire online." },
+    seo: { title: "Midnight Kissed Perfume for Women | Velari Scents", description: "Midnight Kissed by Velari Scents: a sweet, sensual women's eau de parfum with vanilla, caramel and amber notes. Rs. 4,000. Enquire online." },
   },
 ];
 export const rs = (n: number) => `Rs. ${n.toLocaleString("en-PK")}`;
