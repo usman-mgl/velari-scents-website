@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
-import { PRODUCTS, SITE, rs, waLink } from "@/lib/site";
+import { PRODUCTS, SITE, rs, waLink, DELIVERY_NOTE } from "@/lib/site";
 import { pageMeta, crumbs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -53,7 +53,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <Link href="/contact-us" className="btn">Email enquiry</Link>
             <Link href="/products" className="btn">All products</Link>
           </div>
-          <p className="mt-4 text-sm text-mist">Cash on delivery available.</p>
+          <p className="mt-4 text-sm text-mist">Cash on delivery available. {DELIVERY_NOTE}</p>
         </div>
       </section>
 

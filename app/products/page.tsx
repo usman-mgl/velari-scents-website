@@ -6,7 +6,7 @@ import { pageMeta, crumbs } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Luxury Perfumes in Pakistan | Velari Scents Collection",
-  description: "Browse the Velari Scents collection: Aura 27 perfume for men and Midnight Kissed perfume for women, both eau de parfum. View details and enquire online.",
+  description: "Browse Velari Scents luxury perfumes: Aura 27 for men and Midnight Kissed for women. Cash on delivery in Rawalpindi and Islamabad.",
   path: "/products",
 });
 
@@ -16,7 +16,7 @@ export default function Products() {
     <>
       <section className="wrap py-16 md:py-24">
         <h1 className="max-w-3xl text-5xl md:text-6xl">Luxury perfumes in Pakistan, from Velari Scents</h1>
-        <p className="mt-6 max-w-2xl text-lg text-mist">Two eau de parfums, one for men and one for women. Open a product to see its details, or send us an enquiry to order.</p>
+        <p className="mt-6 max-w-2xl text-lg text-mist">Two eau de parfums, one for men and one for women. Open a product to see its details, then order on WhatsApp or by email. We deliver in Rawalpindi and Islamabad only, with cash on delivery.</p>
       </section>
       <section className="wrap" aria-labelledby="all-h">
         <h2 id="all-h" className="sr-only">All perfumes</h2>

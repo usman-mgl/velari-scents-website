@@ -8,8 +8,8 @@ import { POSTS } from "@/lib/posts";
 import { pageMeta, crumbs } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Velari Scents | Buy Perfume Online in Pakistan",
-  description: "Shop Velari Scents eau de parfum online in Pakistan: Aura 27 for men and Midnight Kissed for women, in black-and-gold luxury packaging.",
+  title: "Velari Scents | Buy Perfume Online in Rawalpindi",
+  description: "Order Velari Scents eau de parfum online in Rawalpindi and Islamabad: Aura 27 for men and Midnight Kissed for women. Cash on delivery available.",
   path: "/",
 });
 
@@ -36,7 +36,7 @@ export default function Home() {
           ))}
         </div>
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex justify-center px-6 pt-10 md:pt-14">
-          <h1 id="hero-h" className="max-w-3xl text-center text-4xl drop-shadow-[0_2px_20px_rgba(0,0,0,.8)] md:text-6xl">Perfume online in Pakistan, worn like a signature</h1>
+          <h1 id="hero-h" className="max-w-3xl text-center text-4xl drop-shadow-[0_2px_20px_rgba(0,0,0,.8)] md:text-6xl">Perfume online in Rawalpindi and Islamabad, worn like a signature</h1>
         </div>
       </section>
 
@@ -67,7 +67,7 @@ export default function Home() {
           {[
             { i: Package, t: "Dressed for gifting", d: "Every bottle is shown with a matching sample vial and a black-and-gold box with a gold line pattern." },
             { i: Droplet, t: "Two distinct signatures", d: "Aura 27 is built on bergamot, lavender and amber. Midnight Kissed is its warm, burgundy counterpart for women." },
-            { i: Truck, t: "Cash on delivery", d: "Order Aura 27 or Midnight Kissed by WhatsApp or email and pay when it is delivered." },
+            { i: Truck, t: "Cash on delivery", d: "Order Aura 27 or Midnight Kissed by WhatsApp or email and pay when it is delivered. We deliver in Rawalpindi and Islamabad only." },
           ].map(({ i: Icon, t, d }) => (
             <div key={t} className="bg-obsidian p-8">
               <Icon className="h-7 w-7 text-gold" strokeWidth={1.25} aria-hidden />

@@ -6,7 +6,7 @@ import { pageMeta, crumbs } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Contact Velari Scents | Perfume Orders & Enquiries",
-  description: "Contact Velari Scents to ask about Aura 27, Midnight Kissed or upcoming collections. Send your enquiry and we will get back to you.",
+  description: "Contact Velari Scents on WhatsApp or email to order Aura 27 or Midnight Kissed. We deliver in Rawalpindi and Islamabad, with cash on delivery.",
   path: "/contact-us",
 });
 
@@ -15,7 +15,9 @@ export default function Contact() {
     ["Email", <div key="e">{CONTACT.emails.map((e) => <a key={e} href={`mailto:${e}`} className="block hover:text-gold">{e}</a>)}</div>],
     ["WhatsApp", <div key="w">{CONTACT.whatsapp.map((w) => <a key={w.intl} href={`https://wa.me/${w.intl}`} className="block hover:text-gold">{w.display}</a>)}</div>],
     ["Address", <span key="a" className="text-mist">[Business address to be added]</span>],
-    ["Instagram", <span key="i" className="text-mist">[Instagram link to be added]</span>],
+    ["Instagram", <a key="i" href={CONTACT.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-gold">@velari.scent</a>],
+    ["Facebook", <a key="f" href={CONTACT.facebook} target="_blank" rel="noopener noreferrer" className="hover:text-gold">Velari Scents on Facebook</a>],
+    ["Delivery", <span key="d">Rawalpindi and Islamabad only. Cash on delivery available.</span>],
   ];
   return (
     <>

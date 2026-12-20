@@ -13,7 +13,7 @@ export const NAV = [
   { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact-us" },
 ];
-// Supplied by the business. Address, phone-call number and social links are still missing.
+// Supplied by the business. Address and a phone-call number are still missing.
 export const CONTACT = {
   emails: ["usmanmgl101@gmail.com", "awaismalik0031@gmail.com"],
   whatsapp: [
@@ -21,8 +21,11 @@ export const CONTACT = {
     { display: "0312-3994675", intl: "923123994675" },
   ],
   address: undefined as string | undefined,
-  instagram: undefined as string | undefined,
+  instagram: "https://www.instagram.com/velari.scent",
+  facebook: "https://www.facebook.com/share/1JvyTNQ644/",
 };
+export const DELIVERY_AREAS = ["Rawalpindi", "Islamabad"];
+export const DELIVERY_NOTE = "We currently deliver in Rawalpindi and Islamabad only.";
 export const waLink = (text = "Hello Velari Scents, I'd like to ask about your perfumes.") =>
   `https://wa.me/${CONTACT.whatsapp[0].intl}?text=${encodeURIComponent(text)}`;
 

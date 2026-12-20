@@ -6,6 +6,19 @@ export type Post = {
 const date = "2026-12-18";
 export const POSTS: Post[] = [
   {
+    slug: "buy-perfume-online-rawalpindi-islamabad", date, title: "Buy perfume online in Rawalpindi and Islamabad",
+    excerpt: "How to order Velari Scents perfume online, pay on delivery and what to know about our delivery areas.",
+    seo: { title: "Buy Perfume Online in Rawalpindi & Islamabad | Velari", description: "Buy perfume online in Rawalpindi and Islamabad from Velari Scents. Order Aura 27 or Midnight Kissed by WhatsApp or email and pay on delivery." },
+    image: { src: "/images/velari-black-gold-perfume-box.webp", alt: "Velari Scents black perfume box with a diagonal gold line pattern" },
+    related: { slug: "aura-27", label: "Shop Aura 27" },
+    sections: [
+      { h2: "Where we deliver", p: ["Velari Scents currently delivers in Rawalpindi and Islamabad only. If you live in either city, you can buy perfume online without visiting a shop."] },
+      { h2: "How to order", p: ["Choose your perfume on our products page, then message us on WhatsApp or send an email enquiry. Aura 27 is our men's eau de parfum, and Midnight Kissed is our women's eau de parfum."] },
+      { h2: "Pay on delivery", p: ["Cash on delivery is available on all Velari Scents products, so you pay when your order arrives."] },
+      { h2: "Not sure which scent to pick?", p: ["Read our guide on how to choose a perfume, or message us and we will help you decide."] },
+    ],
+  },
+  {
     slug: "how-to-choose-a-perfume", date, title: "How to choose a perfume",
     excerpt: "Start with the occasion, learn the three layers of notes, and test on skin before you commit.",
     seo: { title: "How to Choose a Perfume: A Simple Guide | Velari Scents", description: "Not sure how to choose a perfume? Learn to match scent to occasion, read top, heart and base notes, and test on skin before you buy." },

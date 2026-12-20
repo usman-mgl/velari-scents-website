@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { NAV, CONTACT } from "@/lib/site";
+import { NAV, CONTACT, DELIVERY_NOTE } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -9,6 +9,7 @@ export default function Footer() {
         <div>
           <Image src="/images/velari-logo.png" alt="Velari Scents" width={692} height={236} className="h-10 w-auto" loading="lazy" />
           <p className="mt-5 max-w-sm text-mist">Velari Scents makes eau de parfum for those who would rather be remembered than noticed. Aura 27 for men, Midnight Kissed for women.</p>
+          <p className="mt-3 text-sm text-gold">{DELIVERY_NOTE}</p>
         </div>
         <nav aria-label="Footer">
           <h2 className="text-xl text-gold">Explore</h2>
@@ -21,6 +22,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-2 text-mist">
             {CONTACT.emails.map((e) => <li key={e}><a href={`mailto:${e}`} className="hover:text-ivory">{e}</a></li>)}
             {CONTACT.whatsapp.map((w) => <li key={w.intl}><a href={`https://wa.me/${w.intl}`} className="hover:text-ivory">WhatsApp {w.display}</a></li>)}
+            <li><a href={CONTACT.instagram} rel="noopener noreferrer" target="_blank" className="hover:text-ivory">Instagram</a> · <a href={CONTACT.facebook} rel="noopener noreferrer" target="_blank" className="hover:text-ivory">Facebook</a></li>
             <li><Link href="/contact-us" className="text-ivory underline decoration-gold/60 underline-offset-4 hover:text-gold">Send an enquiry</Link></li>
           </ul>
         </div>
