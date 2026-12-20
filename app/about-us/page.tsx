@@ -35,7 +35,6 @@ export default function About() {
         <h2 id="story-h" className="text-4xl">Our story</h2>
         <div className="space-y-5 text-lg text-mist">
           <p>Velari describes itself as the result of years of work, failures, doubt and belief. In the brand&rsquo;s own words, it isn&rsquo;t just a product but a blend of emotions, and what is created with heart never fades.</p>
-          <p className="border border-dashed border-gold/50 p-4 text-base">[Placeholder: founder name, founding year and the full Velari Scents story to be supplied by the business. Nothing here has been invented.]</p>
         </div>
       </section>
 

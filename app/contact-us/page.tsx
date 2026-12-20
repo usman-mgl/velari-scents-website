@@ -14,7 +14,6 @@ export default function Contact() {
   const rows: [string, React.ReactNode][] = [
     ["Email", <div key="e">{CONTACT.emails.map((e) => <a key={e} href={`mailto:${e}`} className="block hover:text-gold">{e}</a>)}</div>],
     ["WhatsApp", <div key="w">{CONTACT.whatsapp.map((w) => <a key={w.intl} href={`https://wa.me/${w.intl}`} className="block hover:text-gold">{w.display}</a>)}</div>],
-    ["Address", <span key="a" className="text-mist">[Business address to be added]</span>],
     ["Instagram", <a key="i" href={CONTACT.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-gold">@velari.scent</a>],
     ["Facebook", <a key="f" href={CONTACT.facebook} target="_blank" rel="noopener noreferrer" className="hover:text-gold">Velari Scents on Facebook</a>],
     ["Delivery", <span key="d">Rawalpindi and Islamabad only. Cash on delivery available.</span>],

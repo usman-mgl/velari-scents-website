@@ -46,7 +46,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <p className="text-gold">{p.audience}</p>
           <h1 className="mt-2 text-5xl md:text-6xl">{p.name}</h1>
           <p className="mt-3 font-display text-2xl italic text-mist">{p.tagline}</p>
-          <p className="mt-6 text-2xl">{p.price ? rs(p.price) : <span className="text-mist">Price to be confirmed</span>}</p>
+          {p.price && <p className="mt-6 text-2xl">{rs(p.price)}</p>}
           <div className="mt-6 space-y-4 text-lg text-mist">{p.description.map((d) => <p key={d}>{d}</p>)}</div>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href={waLink(`Hello Velari Scents, I'd like to order ${p.name}.`)} className="btn btn-solid">Order on WhatsApp</a>
@@ -67,13 +67,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 <div key={t} className="bg-obsidian p-6"><dt className="font-display text-2xl text-gold">{t}</dt><dd className="mt-2 text-lg text-mist">{n.join(", ")}</dd></div>
               ))}
             </dl>
-          ) : (
-            <dl className="mt-6 grid gap-px bg-gold/25 md:grid-cols-3">
-              {["Top notes", "Heart notes", "Base notes"].map((t) => (
-                <div key={t} className="bg-obsidian p-6"><dt className="font-display text-2xl text-gold">{t}</dt><dd className="mt-2 text-mist">[To be supplied by Velari Scents]</dd></div>
-              ))}
-            </dl>
-          )}
+          ) : null}
         </section>
       )}
       {p.moments && (
@@ -82,12 +76,6 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <ul className="mt-6 flex flex-wrap gap-3">{p.moments.map((m) => <li key={m} className="border border-gold/30 px-4 py-2">{m}</li>)}</ul>
         </section>
       )}
-      <section className="wrap py-10" aria-labelledby="spec-h">
-        <h2 id="spec-h" className="text-4xl">Product details</h2>
-        <p className="mt-4 max-w-2xl border border-dashed border-gold/50 p-4 text-mist">
-          [Placeholder: {p.notes ? "bottle size and ingredients" : "bottle size and ingredients"} to be supplied by Velari Scents. None have been assumed.]
-        </p>
-      </section>
       <section className="wrap py-10">
         <h2 className="text-3xl">Explore more from Velari Scents</h2>
         <div className="mt-6 flex flex-wrap gap-4">

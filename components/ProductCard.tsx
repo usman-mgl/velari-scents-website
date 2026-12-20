@@ -12,7 +12,7 @@ export default function ProductCard({ p, priority = false }: { p: Product; prior
         <p className="text-sm text-gold">{p.audience}</p>
         <h3 className="mt-1 text-4xl"><Link href={`/products/${p.slug}`}>{p.name}</Link></h3>
         <p className="mt-3 text-mist">{p.summary}</p>
-        <p className="mt-4 text-lg">{p.price ? rs(p.price) : <span className="text-mist">Price to be confirmed</span>}</p>
+        {p.price && <p className="mt-4 text-lg">{rs(p.price)}</p>}
         <div className="mt-6 flex flex-wrap gap-3 pt-2">
           <Link href={`/products/${p.slug}`} className="btn btn-solid">View details</Link>
           <Link href="/contact-us" className="btn">Enquire</Link>

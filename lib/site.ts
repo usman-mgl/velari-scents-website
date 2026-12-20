@@ -1,7 +1,6 @@
 export const SITE = {
   name: "Velari Scents",
-  // PLACEHOLDER: replace with the real domain (set NEXT_PUBLIC_SITE_URL on the host).
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.velariscents.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://velari-scents-website.vercel.app",
   logo: "/images/velari-logo.png",
   ogImage: "/images/og-velari-scents.jpg",
 };
@@ -13,7 +12,6 @@ export const NAV = [
   { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact-us" },
 ];
-// Supplied by the business. Address and a phone-call number are still missing.
 export const CONTACT = {
   emails: ["usmanmgl101@gmail.com", "awaismalik0031@gmail.com"],
   whatsapp: [
